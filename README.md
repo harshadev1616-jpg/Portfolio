@@ -2,7 +2,7 @@
 
 Personal portfolio website for **Harsha Vardhan Gowda**, a full-stack web developer for freelancers and agencies — building web apps, websites, and REST APIs (Django, Python), white-label ready.
 
-🔗 **Live site:** _add your Vercel URL here once deployed_
+🔗 **Live site:** https://hvg-six.vercel.app/
 
 ## Tech
 
