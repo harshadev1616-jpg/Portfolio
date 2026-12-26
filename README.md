@@ -4,7 +4,7 @@ A static portfolio for a full-stack developer who partners with freelancers and 
 
 ## Run
 
-Open `index.html` directly or run `npm run dev` with Python 3 installed and visit http://127.0.0.1:8000/. The checked-in assets work offline. No account or environment variables are needed.
+Open `index.html` directly or run `npm --prefix src run dev` with Python 3 installed and visit http://127.0.0.1:8000/. The checked-in assets work offline. No account or environment variables are needed.
 
 ## Update
 
@@ -19,11 +19,12 @@ Open `index.html` directly or run `npm run dev` with Python 3 installed and visi
 Use Node 22 or later and npm. Run these commands after changing the scene source.
 
 ```sh
+cd src
 npm ci
 npm run check
 npm run build
 ```
 
-Commit the regenerated `assets/particles.js` with the source. Static hosting needs only `index.html`, `script.js`, `style.css` and `assets/`. The Inter and Three.js licenses are in the assets directory.
+Commit the regenerated `assets/particles.js` with the source. Build tools live under `src/` so the hosting service can treat the root as a static site. Static hosting needs only `index.html`, `script.js`, `style.css` and `assets/`. The Inter and Three.js licenses are in the assets directory.
 
 © Harsha Vardhan Gowda
