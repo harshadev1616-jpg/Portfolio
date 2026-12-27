@@ -1,6 +1,6 @@
 # Harsha N — Full-Stack & AI/ML Developer
 
-[Visit the portfolio](https://hvg-six.vercel.app/)
+[Visit the portfolio](https://harsha-n.vercel.app/)
 
 The portfolio includes an interactive particle portrait, a neural network view, and a 3D entrance to five project case studies. Each project links directly to its live demo.
 
