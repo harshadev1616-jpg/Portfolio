@@ -383,7 +383,6 @@ function sendMail(e) {
   const phoneLine = ph ? `Phone: ${ph}\n` : '';
   window.location.href = `mailto:hvgtech16@gmail.com?subject=${encodeURIComponent('Project inquiry from ' + n)}&body=${encodeURIComponent(`Hi Harsha,\n\nName: ${n}\nEmail: ${em}\n${phoneLine}\n${m}`)}`;
   document.getElementById('fsent').hidden = false;
-  e.target.reset();
 }
 
 /* ══════════════════════════════════════
